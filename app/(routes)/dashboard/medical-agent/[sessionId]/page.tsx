@@ -276,7 +276,8 @@ const MedicalVoiceAgent = () => {
       // @ts-ignore
       // vapiRef.current?.start(VapiAgentConfig); // don't delete comment that agent
             // 306bf699-74de-45b8-aaa5-d351458f3c17
-      vapiRef.current?.start('477c53170fb54a81817f64fc2120b320')
+        
+      vapiRef.current?.start('306bf699-74de-45b8-aaa5-d351458f3c17')
 
       vapiRef.current?.on('call-start', () => {
         setCallStarted(true)
